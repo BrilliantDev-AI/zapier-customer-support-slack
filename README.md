@@ -1,5 +1,5 @@
 # ai-customer-support-bot-zapier
-An AI-powered customer support automation built with Zapier that analyzes Google Form inquiries using Gemini AI, automatically responds to common questions via Gmail, escalates unresolved requests, and notifies support teams through Slack.
+An AI-powered customer support automation built with Zapier that analyzes Google Form inquiries using Gemini AI, automatically responds to common questions via Gmail, escalates unresolved requests, and notifies support teams via Slack.
 #  AI Customer Support Bot
 
 > An AI-powered Zapier automation that reads incoming customer support requests, uses Google AI Studio (Gemini) to determine whether the AI can confidently answer, and automatically routes the response — sending a direct AI-generated answer with a team notification when it can, or falling back to a graceful handoff email when it can't.
